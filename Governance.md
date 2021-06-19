@@ -4,7 +4,7 @@
     In similar way to `CreateProgramGovernance` instruction and `program` account it would setup a `governance` over a `mint` account and validate mint authority and/or transfer it to the `governance` account at the creation time. 
 
 1. Prevent creating `mint` and `program` governances using `CreateAccountGovernance`. They should be created using the account type specific instructions.
-    The main reason for this is to provide a better UI where we could clearly indicate to users what type of governance they work with.
+    The main reason for this is to provide a better UI where we could clearly indicate to users what type of governance they work with. It's possible to infer what account type a governance is for but it doesn't have the same strong guarantees as the specific accounts.
 
 1. Require and validate  `community` and `council` token possession to create a `realm`. It should prevent anecdotal `realm` creations by users who don't posses the relevant tokens. 
 
