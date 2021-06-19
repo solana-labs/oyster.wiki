@@ -24,9 +24,9 @@
    Users find it confusing when `yes_vote_threshold_percentage` is below 50%. Some interpret it as min votes to tip while others still expect that majority still has to be reached. 
    I think more common and intuitive threshold is how many (as percentage) votes should be cast for a vote to be valid. For example for vote to be valid 80% of community members must vote and then majority of 50%+1 within the voting population is required to tip the vote
 
-1. Add timestamps to SignOff instructions 
+1. Add timestamps to `SignOff` instructions 
 
-1. Add timestamps to CastVote instructions 
+1. Add timestamps to `CastVote` instructions 
 
 1. Support ordering of instruction within a proposal 
 
